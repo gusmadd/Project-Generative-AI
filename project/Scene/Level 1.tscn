@@ -1,18 +1,28 @@
 [gd_scene format=3 uid="uid://shubvlopxymy"]
 
-[ext_resource type="PackedScene" path="res://Script/Intro Text level.tscn" id="98_intro"]
-[ext_resource type="Texture2D" uid="uid://bp021jdeyxktc" path="res://Asset/Level Asset/BackGround.jpg" id="1_wtcfe"]
+[ext_resource type="Texture2D" uid="uid://vlvudr3va2g7" path="res://Asset/Level Asset/Kelap-kelip 01 · 0000 ms · Motion 3 detik.png" id="1_wr7g1"]
 [ext_resource type="Texture2D" uid="uid://bgxh4qb4ednep" path="res://Asset/Level Asset/Minus 1.png" id="2_0e48y"]
+[ext_resource type="Texture2D" uid="uid://dq6iee2mrl2qw" path="res://Asset/Level Asset/Kelap-kelip 02 · 0250 ms.png" id="2_4ds8r"]
 [ext_resource type="Texture2D" uid="uid://commadkrs8jwr" path="res://Asset/Karakter/Death 01.png" id="3_2nhjh"]
 [ext_resource type="Texture2D" uid="uid://b7kinlomqbvum" path="res://Asset/Karakter/Idle 01.png" id="3_epypp"]
+[ext_resource type="Texture2D" uid="uid://d26xo4671uxlo" path="res://Asset/Level Asset/Kelap-kelip 03 · 0500 ms.png" id="3_ohlib"]
 [ext_resource type="Texture2D" uid="uid://dud8n2n5silkc" path="res://Asset/Karakter/Death 02.png" id="4_bjha6"]
+[ext_resource type="Texture2D" uid="uid://duunf7aysisei" path="res://Asset/Level Asset/Kelap-kelip 04 · 0750 ms.png" id="4_cdlyd"]
 [ext_resource type="Texture2D" uid="uid://bh48rjqw1jj8i" path="res://Asset/Karakter/Death 03.png" id="5_gt76g"]
+[ext_resource type="Texture2D" uid="uid://bxhf17fa0a8dl" path="res://Asset/Level Asset/Kelap-kelip 05 · 1000 ms.png" id="5_qlnbw"]
 [ext_resource type="Texture2D" uid="uid://cet0ptdg4q218" path="res://Asset/Karakter/Death 04.png" id="6_1fr6y"]
+[ext_resource type="Texture2D" uid="uid://mms1g6qfdb3e" path="res://Asset/Level Asset/Kelap-kelip 06 · 1250 ms.png" id="6_nvlxd"]
 [ext_resource type="Texture2D" uid="uid://dtj6pj5h15sii" path="res://Asset/Karakter/Death 05.png" id="7_2hxjc"]
+[ext_resource type="Texture2D" uid="uid://ccr52rucl7cta" path="res://Asset/Level Asset/Kelap-kelip 07 · 1500 ms.png" id="7_r67wf"]
 [ext_resource type="Texture2D" uid="uid://c32a2qofrkr03" path="res://Asset/Karakter/Death 06.png" id="8_ebxd8"]
+[ext_resource type="Texture2D" uid="uid://chau6s0d5uw8u" path="res://Asset/Level Asset/Kelap-kelip 08 · 1750 ms.png" id="8_n8axa"]
 [ext_resource type="Texture2D" uid="uid://730qligave44" path="res://Asset/Karakter/Death 07.png" id="9_2u7jv"]
+[ext_resource type="Texture2D" uid="uid://b1itlbbxsi717" path="res://Asset/Level Asset/Kelap-kelip 09 · 2000 ms.png" id="9_nwa74"]
 [ext_resource type="Texture2D" uid="uid://6unnqmjgrarr" path="res://Asset/Karakter/Death 08.png" id="10_24dk6"]
+[ext_resource type="Texture2D" uid="uid://cjqback65ljej" path="res://Asset/Level Asset/Kelap-kelip 10 · 2250 ms.png" id="10_4886n"]
+[ext_resource type="Texture2D" uid="uid://cxacjrngrsvpx" path="res://Asset/Level Asset/Kelap-kelip 11 · 2500 ms.png" id="11_fsrw1"]
 [ext_resource type="Texture2D" uid="uid://b7rqno3qm8hw" path="res://Asset/Karakter/Idle 02.png" id="12_mryly"]
+[ext_resource type="Texture2D" uid="uid://c7e3wx1m31cq" path="res://Asset/Level Asset/Kelap-kelip 12 · 2750 ms.png" id="12_mtmpj"]
 [ext_resource type="Texture2D" uid="uid://bwi77clbvkwtf" path="res://Asset/Karakter/Idle 03.png" id="13_kq1c5"]
 [ext_resource type="Texture2D" uid="uid://003oy5m2dap6" path="res://Asset/Karakter/Idle 04.png" id="14_ornx7"]
 [ext_resource type="Texture2D" uid="uid://cn358wulpi1jm" path="res://Asset/Karakter/Idle 05.png" id="15_cnnru"]
@@ -79,7 +89,52 @@
 [ext_resource type="Texture2D" uid="uid://c86nabvb4ke7y" path="res://Asset/Check Point/check point sesudah/Checkpoint_After_12.png" id="76_4886n"]
 [ext_resource type="Script" uid="uid://c35vccf1k8yhe" path="res://Script/checkpoint.gd" id="77_fsrw1"]
 [ext_resource type="Script" uid="uid://br1tnc2bs6bg" path="res://Script/disappearing_platform.gd" id="78_218vy"]
+[ext_resource type="PackedScene" uid="uid://b5vgjdda84qm6" path="res://Script/Intro Text level.tscn" id="98_intro"]
 [ext_resource type="PackedScene" uid="uid://fb02dujtj1to" path="res://Script/pause.tscn" id="99_pause"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_8d8pf"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_wr7g1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_4ds8r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_ohlib")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_cdlyd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_qlnbw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_nvlxd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_r67wf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_n8axa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_nwa74")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_4886n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_fsrw1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_mtmpj")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 12.0
+}]
 
 [sub_resource type="ConvexPolygonShape2D" id="ConvexPolygonShape2D_8d8pf"]
 points = PackedVector2Array(-75, 49, 662, 49, 662, 99, -75, 99)
@@ -381,130 +436,110 @@ size = Vector2(150, 50)
 
 [node name="ParallaxBackground" type="ParallaxBackground" parent="." unique_id=431097827]
 
-[node name="ParallaxLayer" type="ParallaxLayer" parent="ParallaxBackground" unique_id=557084400]
-position = Vector2(-3, -185)
+[node name="ParallaxLayer" type="ParallaxLayer" parent="ParallaxBackground" unique_id=2103383203]
 motion_scale = Vector2(0.5, 0.5)
 motion_offset = Vector2(0.5, 0.5)
 
-[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer" unique_id=1596510278]
-position = Vector2(533.9591, 351.2795)
-scale = Vector2(0.45999935, 0.45999935)
-texture = ExtResource("1_wtcfe")
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="ParallaxBackground/ParallaxLayer" unique_id=863533183]
+position = Vector2(1069, 580)
+scale = Vector2(0.8, 0.8)
+sprite_frames = SubResource("SpriteFrames_8d8pf")
+autoplay = "default"
+frame = 11
+frame_progress = 1.0
 
-[node name="Sprite2D3" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer" unique_id=1909828045]
-position = Vector2(534, -293)
-scale = Vector2(0.45999935, 0.45999935)
-texture = ExtResource("1_wtcfe")
+[node name="AnimatedSprite2D3" type="AnimatedSprite2D" parent="ParallaxBackground/ParallaxLayer" unique_id=1093444402]
+position = Vector2(1069, 1782.9999)
+scale = Vector2(0.8, 0.8)
+sprite_frames = SubResource("SpriteFrames_8d8pf")
+autoplay = "default"
+frame = 11
+frame_progress = 1.0
 
-[node name="Sprite2D2" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer" unique_id=1087376620]
-position = Vector2(533.9591, 913.27954)
-scale = Vector2(0.45999935, 0.45999935)
-texture = ExtResource("1_wtcfe")
+[node name="AnimatedSprite2D2" type="AnimatedSprite2D" parent="ParallaxBackground/ParallaxLayer" unique_id=1134229049]
+position = Vector2(1069, -641)
+scale = Vector2(0.8, 0.8)
+sprite_frames = SubResource("SpriteFrames_8d8pf")
+autoplay = "default"
+frame_progress = 0.19464697
 
-[node name="Sprite2D4" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer" unique_id=2012451736]
-position = Vector2(534, 1609)
-scale = Vector2(0.45999935, 0.45999935)
-texture = ExtResource("1_wtcfe")
-
-[node name="ParallaxLayer3" type="ParallaxLayer" parent="ParallaxBackground" unique_id=1608910860]
-position = Vector2(-1266, -185)
+[node name="ParallaxLayer3" type="ParallaxLayer" parent="ParallaxBackground" unique_id=619384820]
+position = Vector2(2178, 0)
 motion_scale = Vector2(0.5, 0.5)
 motion_offset = Vector2(0.5, 0.5)
 
-[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer3" unique_id=319052173]
-position = Vector2(533.9591, 351.2795)
-scale = Vector2(0.45999935, 0.45999935)
-texture = ExtResource("1_wtcfe")
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="ParallaxBackground/ParallaxLayer3" unique_id=1887962748]
+position = Vector2(1069, 580)
+scale = Vector2(0.8, 0.8)
+sprite_frames = SubResource("SpriteFrames_8d8pf")
+autoplay = "default"
+frame_progress = 0.14642571
 
-[node name="Sprite2D4" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer3" unique_id=196891870]
-position = Vector2(534, -289.00003)
-scale = Vector2(0.45999935, 0.45999935)
-texture = ExtResource("1_wtcfe")
+[node name="AnimatedSprite2D3" type="AnimatedSprite2D" parent="ParallaxBackground/ParallaxLayer3" unique_id=1553101077]
+position = Vector2(1069, 1782.9999)
+scale = Vector2(0.8, 0.8)
+sprite_frames = SubResource("SpriteFrames_8d8pf")
+autoplay = "default"
+frame_progress = 0.86903435
 
-[node name="Sprite2D2" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer3" unique_id=66017740]
-position = Vector2(533.9591, 913.27954)
-scale = Vector2(0.45999935, 0.45999935)
-texture = ExtResource("1_wtcfe")
+[node name="AnimatedSprite2D2" type="AnimatedSprite2D" parent="ParallaxBackground/ParallaxLayer3" unique_id=323832448]
+position = Vector2(1069, -641)
+scale = Vector2(0.8, 0.8)
+sprite_frames = SubResource("SpriteFrames_8d8pf")
+autoplay = "default"
+frame_progress = 0.19464697
 
-[node name="Sprite2D3" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer3" unique_id=1001435973]
-position = Vector2(534, 1558)
-scale = Vector2(0.45999935, 0.45999935)
-texture = ExtResource("1_wtcfe")
-
-[node name="ParallaxLayer2" type="ParallaxLayer" parent="ParallaxBackground" unique_id=96563087]
-position = Vector2(1263, -185)
+[node name="ParallaxLayer4" type="ParallaxLayer" parent="ParallaxBackground" unique_id=1375431945]
+position = Vector2(4345, 0)
 motion_scale = Vector2(0.5, 0.5)
 motion_offset = Vector2(0.5, 0.5)
 
-[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer2" unique_id=1151447787]
-position = Vector2(533.9591, 351.2795)
-scale = Vector2(0.45999935, 0.45999935)
-texture = ExtResource("1_wtcfe")
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="ParallaxBackground/ParallaxLayer4" unique_id=1468591534]
+position = Vector2(1069, 580)
+scale = Vector2(0.8, 0.8)
+sprite_frames = SubResource("SpriteFrames_8d8pf")
+autoplay = "default"
+frame_progress = 0.14642571
 
-[node name="Sprite2D3" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer2" unique_id=195574021]
-position = Vector2(534, -353.00003)
-scale = Vector2(0.45999935, 0.45999935)
-texture = ExtResource("1_wtcfe")
+[node name="AnimatedSprite2D3" type="AnimatedSprite2D" parent="ParallaxBackground/ParallaxLayer4" unique_id=1873537876]
+position = Vector2(1069, 1782.9999)
+scale = Vector2(0.8, 0.8)
+sprite_frames = SubResource("SpriteFrames_8d8pf")
+autoplay = "default"
+frame_progress = 0.86903435
 
-[node name="Sprite2D2" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer2" unique_id=1625241762]
-position = Vector2(533.9591, 913.27954)
-scale = Vector2(0.45999935, 0.45999935)
-texture = ExtResource("1_wtcfe")
+[node name="AnimatedSprite2D2" type="AnimatedSprite2D" parent="ParallaxBackground/ParallaxLayer4" unique_id=1356195715]
+position = Vector2(1069, -641)
+scale = Vector2(0.8, 0.8)
+sprite_frames = SubResource("SpriteFrames_8d8pf")
+autoplay = "default"
+frame_progress = 0.19464697
 
-[node name="Sprite2D4" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer2" unique_id=1122000803]
-position = Vector2(534, 1611)
-scale = Vector2(0.45999935, 0.45999935)
-texture = ExtResource("1_wtcfe")
-
-[node name="ParallaxLayer4" type="ParallaxLayer" parent="ParallaxBackground" unique_id=1534474524]
-position = Vector2(2490, -185)
+[node name="ParallaxLayer2" type="ParallaxLayer" parent="ParallaxBackground" unique_id=1041058597]
+position = Vector2(-2176, 0)
 motion_scale = Vector2(0.5, 0.5)
 motion_offset = Vector2(0.5, 0.5)
 
-[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer4" unique_id=194490527]
-position = Vector2(533.9591, 351.2795)
-scale = Vector2(0.45999935, 0.45999935)
-texture = ExtResource("1_wtcfe")
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="ParallaxBackground/ParallaxLayer2" unique_id=780066851]
+position = Vector2(1069, 580)
+scale = Vector2(0.8, 0.8)
+sprite_frames = SubResource("SpriteFrames_8d8pf")
+autoplay = "default"
+frame_progress = 0.28816503
 
-[node name="Sprite2D3" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer4" unique_id=117767930]
-position = Vector2(534, -353.00003)
-scale = Vector2(0.45999935, 0.45999935)
-texture = ExtResource("1_wtcfe")
+[node name="AnimatedSprite2D3" type="AnimatedSprite2D" parent="ParallaxBackground/ParallaxLayer2" unique_id=638684763]
+position = Vector2(1069, 1782.9999)
+scale = Vector2(0.8, 0.8)
+sprite_frames = SubResource("SpriteFrames_8d8pf")
+autoplay = "default"
+frame_progress = 0.01077358
 
-[node name="Sprite2D2" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer4" unique_id=1491689901]
-position = Vector2(533.9591, 913.27954)
-scale = Vector2(0.45999935, 0.45999935)
-texture = ExtResource("1_wtcfe")
-
-[node name="Sprite2D4" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer4" unique_id=2100670972]
-position = Vector2(534, 1611)
-scale = Vector2(0.45999935, 0.45999935)
-texture = ExtResource("1_wtcfe")
-
-[node name="ParallaxLayer5" type="ParallaxLayer" parent="ParallaxBackground" unique_id=945000164]
-position = Vector2(3750, -185)
-motion_scale = Vector2(0.5, 0.5)
-motion_offset = Vector2(0.5, 0.5)
-
-[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer5" unique_id=660093053]
-position = Vector2(533.9591, 351.2795)
-scale = Vector2(0.45999935, 0.45999935)
-texture = ExtResource("1_wtcfe")
-
-[node name="Sprite2D3" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer5" unique_id=992951946]
-position = Vector2(534, -353.00003)
-scale = Vector2(0.45999935, 0.45999935)
-texture = ExtResource("1_wtcfe")
-
-[node name="Sprite2D2" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer5" unique_id=948783159]
-position = Vector2(533.9591, 913.27954)
-scale = Vector2(0.45999935, 0.45999935)
-texture = ExtResource("1_wtcfe")
-
-[node name="Sprite2D4" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer5" unique_id=377499092]
-position = Vector2(534, 1611)
-scale = Vector2(0.45999935, 0.45999935)
-texture = ExtResource("1_wtcfe")
+[node name="AnimatedSprite2D2" type="AnimatedSprite2D" parent="ParallaxBackground/ParallaxLayer2" unique_id=999145533]
+position = Vector2(1069, -641)
+scale = Vector2(0.8, 0.8)
+sprite_frames = SubResource("SpriteFrames_8d8pf")
+autoplay = "default"
+frame_progress = 0.19464697
 
 [node name="Platform" type="StaticBody2D" parent="." unique_id=1772266689]
 
@@ -775,9 +810,8 @@ layer = 90
 
 [node name="Pause" parent="Pause Layer" unique_id=284216096 instance=ExtResource("99_pause")]
 
-[node name="Intro Layer" type="CanvasLayer" parent="."]
-layer = 80
+[node name="Intro Layer" type="CanvasLayer" parent="." unique_id=1714823475]
 process_mode = 1
+layer = 80
 
-[node name="Intro" parent="Intro Layer" instance=ExtResource("98_intro")]
-countdown_seconds = 60.0
+[node name="Intro" parent="Intro Layer" unique_id=1685214189 instance=ExtResource("98_intro")]

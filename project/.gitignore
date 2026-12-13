@@ -1,3 +1,7 @@
 # Godot 4+ specific ignores
 .godot/
 /android/
+
+# Video work / style references (not part of the game source)
+/pieces/
+/styles/

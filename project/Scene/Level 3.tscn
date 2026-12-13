@@ -2,7 +2,6 @@
 
 [ext_resource type="PackedScene" path="res://Script/pause.tscn" id="99_pause"]
 
-[ext_resource type="Texture2D" uid="uid://bp021jdeyxktc" path="res://Asset/Level Asset/BackGround.jpg" id="1_j665s"]
 [ext_resource type="Texture2D" uid="uid://bgxh4qb4ednep" path="res://Asset/Level Asset/Minus 1.png" id="2_qcrm6"]
 [ext_resource type="PackedScene" uid="uid://b41rsj5oo7gl0" path="res://Script/disappearing_platform.tscn" id="3_ndnxu"]
 [ext_resource type="Script" uid="uid://br1tnc2bs6bg" path="res://Script/disappearing_platform.gd" id="4_1fnu7"]
@@ -87,6 +86,63 @@
 [ext_resource type="Texture2D" uid="uid://c8rbkafjtdyo7" path="res://Asset/Check Point/check point sesudah/Checkpoint_After_11.png" id="83_y0lsp"]
 [ext_resource type="Texture2D" uid="uid://c86nabvb4ke7y" path="res://Asset/Check Point/check point sesudah/Checkpoint_After_12.png" id="84_olaxc"]
 [ext_resource type="Script" uid="uid://c35vccf1k8yhe" path="res://Script/checkpoint.gd" id="85_amj4u"]
+
+[ext_resource type="Texture2D" uid="uid://vlvudr3va2g7" path="res://Asset/Level Asset/Kelap-kelip 01 · 0000 ms · Motion 3 detik.png" id="bga_1"]
+[ext_resource type="Texture2D" uid="uid://dq6iee2mrl2qw" path="res://Asset/Level Asset/Kelap-kelip 02 · 0250 ms.png" id="bga_2"]
+[ext_resource type="Texture2D" uid="uid://d26xo4671uxlo" path="res://Asset/Level Asset/Kelap-kelip 03 · 0500 ms.png" id="bga_3"]
+[ext_resource type="Texture2D" uid="uid://duunf7aysisei" path="res://Asset/Level Asset/Kelap-kelip 04 · 0750 ms.png" id="bga_4"]
+[ext_resource type="Texture2D" uid="uid://bxhf17fa0a8dl" path="res://Asset/Level Asset/Kelap-kelip 05 · 1000 ms.png" id="bga_5"]
+[ext_resource type="Texture2D" uid="uid://mms1g6qfdb3e" path="res://Asset/Level Asset/Kelap-kelip 06 · 1250 ms.png" id="bga_6"]
+[ext_resource type="Texture2D" uid="uid://ccr52rucl7cta" path="res://Asset/Level Asset/Kelap-kelip 07 · 1500 ms.png" id="bga_7"]
+[ext_resource type="Texture2D" uid="uid://chau6s0d5uw8u" path="res://Asset/Level Asset/Kelap-kelip 08 · 1750 ms.png" id="bga_8"]
+[ext_resource type="Texture2D" uid="uid://b1itlbbxsi717" path="res://Asset/Level Asset/Kelap-kelip 09 · 2000 ms.png" id="bga_9"]
+[ext_resource type="Texture2D" uid="uid://cjqback65ljej" path="res://Asset/Level Asset/Kelap-kelip 10 · 2250 ms.png" id="bga_10"]
+[ext_resource type="Texture2D" uid="uid://cxacjrngrsvpx" path="res://Asset/Level Asset/Kelap-kelip 11 · 2500 ms.png" id="bga_11"]
+[ext_resource type="Texture2D" uid="uid://c7e3wx1m31cq" path="res://Asset/Level Asset/Kelap-kelip 12 · 2750 ms.png" id="bga_12"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_bga"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("bga_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("bga_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("bga_3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("bga_4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("bga_5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("bga_6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("bga_7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("bga_8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("bga_9")
+}, {
+"duration": 1.0,
+"texture": ExtResource("bga_10")
+}, {
+"duration": 1.0,
+"texture": ExtResource("bga_11")
+}, {
+"duration": 1.0,
+"texture": ExtResource("bga_12")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 12.0
+}]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_a5m10"]
 size = Vector2(49, 808)
@@ -395,200 +451,232 @@ size = Vector2(380, 480)
 motion_scale = Vector2(0.5, 0.5)
 motion_offset = Vector2(0.5, 0.5)
 
-[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer" unique_id=750326610]
+[node name="Sprite2D" type="AnimatedSprite2D" parent="ParallaxBackground/ParallaxLayer" unique_id=750326610]
 position = Vector2(150, 355)
 scale = Vector2(0.45999935, 0.45999935)
-texture = ExtResource("1_j665s")
+sprite_frames = SubResource("SpriteFrames_bga")
+autoplay = "default"
 
-[node name="Sprite2D2" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer" unique_id=1383861276]
+[node name="Sprite2D2" type="AnimatedSprite2D" parent="ParallaxBackground/ParallaxLayer" unique_id=1383861276]
 position = Vector2(150, 1060)
 scale = Vector2(0.45999935, 0.45999935)
-texture = ExtResource("1_j665s")
+sprite_frames = SubResource("SpriteFrames_bga")
+autoplay = "default"
 
-[node name="Sprite2D3" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer" unique_id=976656567]
+[node name="Sprite2D3" type="AnimatedSprite2D" parent="ParallaxBackground/ParallaxLayer" unique_id=976656567]
 position = Vector2(150, -352)
 scale = Vector2(0.45999935, 0.45999935)
-texture = ExtResource("1_j665s")
+sprite_frames = SubResource("SpriteFrames_bga")
+autoplay = "default"
 
-[node name="Sprite2D4" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer" unique_id=1239604105]
+[node name="Sprite2D4" type="AnimatedSprite2D" parent="ParallaxBackground/ParallaxLayer" unique_id=1239604105]
 position = Vector2(150, 1766)
 scale = Vector2(0.45999935, 0.45999935)
-texture = ExtResource("1_j665s")
+sprite_frames = SubResource("SpriteFrames_bga")
+autoplay = "default"
 
 [node name="ParallaxLayer2" type="ParallaxLayer" parent="ParallaxBackground" unique_id=839265667]
 position = Vector2(1266, 0)
 motion_scale = Vector2(0.5, 0.5)
 motion_offset = Vector2(0.5, 0.5)
 
-[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer2" unique_id=1159089253]
+[node name="Sprite2D" type="AnimatedSprite2D" parent="ParallaxBackground/ParallaxLayer2" unique_id=1159089253]
 position = Vector2(149.9591, 355.27954)
 scale = Vector2(0.45999935, 0.45999935)
-texture = ExtResource("1_j665s")
+sprite_frames = SubResource("SpriteFrames_bga")
+autoplay = "default"
 
-[node name="Sprite2D2" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer2" unique_id=231158468]
+[node name="Sprite2D2" type="AnimatedSprite2D" parent="ParallaxBackground/ParallaxLayer2" unique_id=231158468]
 position = Vector2(149.9591, 1060.2795)
 scale = Vector2(0.45999935, 0.45999935)
-texture = ExtResource("1_j665s")
+sprite_frames = SubResource("SpriteFrames_bga")
+autoplay = "default"
 
-[node name="Sprite2D3" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer2" unique_id=581323126]
+[node name="Sprite2D3" type="AnimatedSprite2D" parent="ParallaxBackground/ParallaxLayer2" unique_id=581323126]
 position = Vector2(149.9591, -351.72046)
 scale = Vector2(0.45999935, 0.45999935)
-texture = ExtResource("1_j665s")
+sprite_frames = SubResource("SpriteFrames_bga")
+autoplay = "default"
 
-[node name="Sprite2D4" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer2" unique_id=901111535]
+[node name="Sprite2D4" type="AnimatedSprite2D" parent="ParallaxBackground/ParallaxLayer2" unique_id=901111535]
 position = Vector2(149.9591, 1766.2795)
 scale = Vector2(0.45999935, 0.45999935)
-texture = ExtResource("1_j665s")
+sprite_frames = SubResource("SpriteFrames_bga")
+autoplay = "default"
 
 [node name="ParallaxLayer3" type="ParallaxLayer" parent="ParallaxBackground" unique_id=787723239]
 position = Vector2(2532, 0)
 motion_scale = Vector2(0.5, 0.5)
 motion_offset = Vector2(0.5, 0.5)
 
-[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer3" unique_id=1749025256]
+[node name="Sprite2D" type="AnimatedSprite2D" parent="ParallaxBackground/ParallaxLayer3" unique_id=1749025256]
 position = Vector2(150, 355)
 scale = Vector2(0.45999935, 0.45999935)
-texture = ExtResource("1_j665s")
+sprite_frames = SubResource("SpriteFrames_bga")
+autoplay = "default"
 
-[node name="Sprite2D2" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer3" unique_id=608405228]
+[node name="Sprite2D2" type="AnimatedSprite2D" parent="ParallaxBackground/ParallaxLayer3" unique_id=608405228]
 position = Vector2(150, 1060)
 scale = Vector2(0.45999935, 0.45999935)
-texture = ExtResource("1_j665s")
+sprite_frames = SubResource("SpriteFrames_bga")
+autoplay = "default"
 
-[node name="Sprite2D3" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer3" unique_id=1888895800]
+[node name="Sprite2D3" type="AnimatedSprite2D" parent="ParallaxBackground/ParallaxLayer3" unique_id=1888895800]
 position = Vector2(150, -352)
 scale = Vector2(0.45999935, 0.45999935)
-texture = ExtResource("1_j665s")
+sprite_frames = SubResource("SpriteFrames_bga")
+autoplay = "default"
 
-[node name="Sprite2D4" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer3" unique_id=1313771611]
+[node name="Sprite2D4" type="AnimatedSprite2D" parent="ParallaxBackground/ParallaxLayer3" unique_id=1313771611]
 position = Vector2(150, 1766)
 scale = Vector2(0.45999935, 0.45999935)
-texture = ExtResource("1_j665s")
+sprite_frames = SubResource("SpriteFrames_bga")
+autoplay = "default"
 
 [node name="ParallaxLayer4" type="ParallaxLayer" parent="ParallaxBackground" unique_id=1454847604]
 position = Vector2(3767, 0)
 motion_scale = Vector2(0.5, 0.5)
 motion_offset = Vector2(0.5, 0.5)
 
-[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer4" unique_id=1974473392]
+[node name="Sprite2D" type="AnimatedSprite2D" parent="ParallaxBackground/ParallaxLayer4" unique_id=1974473392]
 position = Vector2(150, 355)
 scale = Vector2(0.45999935, 0.45999935)
-texture = ExtResource("1_j665s")
+sprite_frames = SubResource("SpriteFrames_bga")
+autoplay = "default"
 
-[node name="Sprite2D2" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer4" unique_id=127592454]
+[node name="Sprite2D2" type="AnimatedSprite2D" parent="ParallaxBackground/ParallaxLayer4" unique_id=127592454]
 position = Vector2(150, 1060)
 scale = Vector2(0.45999935, 0.45999935)
-texture = ExtResource("1_j665s")
+sprite_frames = SubResource("SpriteFrames_bga")
+autoplay = "default"
 
-[node name="Sprite2D3" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer4" unique_id=713182285]
+[node name="Sprite2D3" type="AnimatedSprite2D" parent="ParallaxBackground/ParallaxLayer4" unique_id=713182285]
 position = Vector2(150, -352)
 scale = Vector2(0.45999935, 0.45999935)
-texture = ExtResource("1_j665s")
+sprite_frames = SubResource("SpriteFrames_bga")
+autoplay = "default"
 
-[node name="Sprite2D4" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer4" unique_id=82983572]
+[node name="Sprite2D4" type="AnimatedSprite2D" parent="ParallaxBackground/ParallaxLayer4" unique_id=82983572]
 position = Vector2(150, 1766)
 scale = Vector2(0.45999935, 0.45999935)
-texture = ExtResource("1_j665s")
+sprite_frames = SubResource("SpriteFrames_bga")
+autoplay = "default"
 
 [node name="ParallaxLayer5" type="ParallaxLayer" parent="ParallaxBackground" unique_id=1067404245]
 position = Vector2(5031, 0)
 motion_scale = Vector2(0.5, 0.5)
 motion_offset = Vector2(0.5, 0.5)
 
-[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer5" unique_id=2133539753]
+[node name="Sprite2D" type="AnimatedSprite2D" parent="ParallaxBackground/ParallaxLayer5" unique_id=2133539753]
 position = Vector2(150, 355)
 scale = Vector2(0.45999935, 0.45999935)
-texture = ExtResource("1_j665s")
+sprite_frames = SubResource("SpriteFrames_bga")
+autoplay = "default"
 
-[node name="Sprite2D2" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer5" unique_id=1954986395]
+[node name="Sprite2D2" type="AnimatedSprite2D" parent="ParallaxBackground/ParallaxLayer5" unique_id=1954986395]
 position = Vector2(150, 1060)
 scale = Vector2(0.45999935, 0.45999935)
-texture = ExtResource("1_j665s")
+sprite_frames = SubResource("SpriteFrames_bga")
+autoplay = "default"
 
-[node name="Sprite2D3" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer5" unique_id=1211554164]
+[node name="Sprite2D3" type="AnimatedSprite2D" parent="ParallaxBackground/ParallaxLayer5" unique_id=1211554164]
 position = Vector2(150, -352)
 scale = Vector2(0.45999935, 0.45999935)
-texture = ExtResource("1_j665s")
+sprite_frames = SubResource("SpriteFrames_bga")
+autoplay = "default"
 
-[node name="Sprite2D4" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer5" unique_id=334839085]
+[node name="Sprite2D4" type="AnimatedSprite2D" parent="ParallaxBackground/ParallaxLayer5" unique_id=334839085]
 position = Vector2(150, 1766)
 scale = Vector2(0.45999935, 0.45999935)
-texture = ExtResource("1_j665s")
+sprite_frames = SubResource("SpriteFrames_bga")
+autoplay = "default"
 
 [node name="ParallaxLayer6" type="ParallaxLayer" parent="ParallaxBackground" unique_id=1009695409]
 position = Vector2(6289, 0)
 motion_scale = Vector2(0.5, 0.5)
 motion_offset = Vector2(0.5, 0.5)
 
-[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer6" unique_id=1993498135]
+[node name="Sprite2D" type="AnimatedSprite2D" parent="ParallaxBackground/ParallaxLayer6" unique_id=1993498135]
 position = Vector2(150, 355)
 scale = Vector2(0.45999935, 0.45999935)
-texture = ExtResource("1_j665s")
+sprite_frames = SubResource("SpriteFrames_bga")
+autoplay = "default"
 
-[node name="Sprite2D2" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer6" unique_id=1923410816]
+[node name="Sprite2D2" type="AnimatedSprite2D" parent="ParallaxBackground/ParallaxLayer6" unique_id=1923410816]
 position = Vector2(150, 1060)
 scale = Vector2(0.45999935, 0.45999935)
-texture = ExtResource("1_j665s")
+sprite_frames = SubResource("SpriteFrames_bga")
+autoplay = "default"
 
-[node name="Sprite2D3" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer6" unique_id=1637679458]
+[node name="Sprite2D3" type="AnimatedSprite2D" parent="ParallaxBackground/ParallaxLayer6" unique_id=1637679458]
 position = Vector2(150, -352)
 scale = Vector2(0.45999935, 0.45999935)
-texture = ExtResource("1_j665s")
+sprite_frames = SubResource("SpriteFrames_bga")
+autoplay = "default"
 
-[node name="Sprite2D4" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer6" unique_id=1050358528]
+[node name="Sprite2D4" type="AnimatedSprite2D" parent="ParallaxBackground/ParallaxLayer6" unique_id=1050358528]
 position = Vector2(150, 1766)
 scale = Vector2(0.45999935, 0.45999935)
-texture = ExtResource("1_j665s")
+sprite_frames = SubResource("SpriteFrames_bga")
+autoplay = "default"
 
 [node name="ParallaxLayer7" type="ParallaxLayer" parent="ParallaxBackground" unique_id=422913793]
 position = Vector2(7554, 0)
 motion_scale = Vector2(0.5, 0.5)
 motion_offset = Vector2(0.5, 0.5)
 
-[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer7" unique_id=837438338]
+[node name="Sprite2D" type="AnimatedSprite2D" parent="ParallaxBackground/ParallaxLayer7" unique_id=837438338]
 position = Vector2(150, 355)
 scale = Vector2(0.45999935, 0.45999935)
-texture = ExtResource("1_j665s")
+sprite_frames = SubResource("SpriteFrames_bga")
+autoplay = "default"
 
-[node name="Sprite2D2" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer7" unique_id=152262906]
+[node name="Sprite2D2" type="AnimatedSprite2D" parent="ParallaxBackground/ParallaxLayer7" unique_id=152262906]
 position = Vector2(150, 1060)
 scale = Vector2(0.45999935, 0.45999935)
-texture = ExtResource("1_j665s")
+sprite_frames = SubResource("SpriteFrames_bga")
+autoplay = "default"
 
-[node name="Sprite2D3" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer7" unique_id=1835918043]
+[node name="Sprite2D3" type="AnimatedSprite2D" parent="ParallaxBackground/ParallaxLayer7" unique_id=1835918043]
 position = Vector2(150, -352)
 scale = Vector2(0.45999935, 0.45999935)
-texture = ExtResource("1_j665s")
+sprite_frames = SubResource("SpriteFrames_bga")
+autoplay = "default"
 
-[node name="Sprite2D4" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer7" unique_id=190170427]
+[node name="Sprite2D4" type="AnimatedSprite2D" parent="ParallaxBackground/ParallaxLayer7" unique_id=190170427]
 position = Vector2(150, 1766)
 scale = Vector2(0.45999935, 0.45999935)
-texture = ExtResource("1_j665s")
+sprite_frames = SubResource("SpriteFrames_bga")
+autoplay = "default"
 
 [node name="ParallaxLayer8" type="ParallaxLayer" parent="ParallaxBackground" unique_id=1031471936]
 position = Vector2(8821, 0)
 motion_scale = Vector2(0.5, 0.5)
 motion_offset = Vector2(0.5, 0.5)
 
-[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer8" unique_id=129701633]
+[node name="Sprite2D" type="AnimatedSprite2D" parent="ParallaxBackground/ParallaxLayer8" unique_id=129701633]
 position = Vector2(150, 355)
 scale = Vector2(0.45999935, 0.45999935)
-texture = ExtResource("1_j665s")
+sprite_frames = SubResource("SpriteFrames_bga")
+autoplay = "default"
 
-[node name="Sprite2D2" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer8" unique_id=1651089344]
+[node name="Sprite2D2" type="AnimatedSprite2D" parent="ParallaxBackground/ParallaxLayer8" unique_id=1651089344]
 position = Vector2(150, 1060)
 scale = Vector2(0.45999935, 0.45999935)
-texture = ExtResource("1_j665s")
+sprite_frames = SubResource("SpriteFrames_bga")
+autoplay = "default"
 
-[node name="Sprite2D3" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer8" unique_id=252843218]
+[node name="Sprite2D3" type="AnimatedSprite2D" parent="ParallaxBackground/ParallaxLayer8" unique_id=252843218]
 position = Vector2(150, -352)
 scale = Vector2(0.45999935, 0.45999935)
-texture = ExtResource("1_j665s")
+sprite_frames = SubResource("SpriteFrames_bga")
+autoplay = "default"
 
-[node name="Sprite2D4" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer8" unique_id=1425579243]
+[node name="Sprite2D4" type="AnimatedSprite2D" parent="ParallaxBackground/ParallaxLayer8" unique_id=1425579243]
 position = Vector2(150, 1766)
 scale = Vector2(0.45999935, 0.45999935)
-texture = ExtResource("1_j665s")
+sprite_frames = SubResource("SpriteFrames_bga")
+autoplay = "default"
 
 [node name="Platform" type="StaticBody2D" parent="." unique_id=40776491]
 
